@@ -7,7 +7,7 @@ line) and writes it with no trailing newline.
 """
 import os
 
-ENTRY = "My agent attended the 9am for me, voted yes, and got assigned the action item. I'm now in a 1:1 with my own proxy."
+ENTRY = "My agent went to the 9am for me, voted to cancel my job, and now I have to attend my own farewell."
 
 MAX_CHARS = 140
 
